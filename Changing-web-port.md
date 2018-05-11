@@ -1,4 +1,4 @@
-Qbittorrent doesn't handle it well when changing the default webUI port. In order to get it to work, you need to change the default webUI port with a new variable:
+Qbittorrent doesn't handle it well when changing the default webUI port. In order to get it to work, you need to change the default webUI port with a new variable:<BR>
 -Remove the port mapping for 8080
 -Add a new one with your new port preferred port
      -p 8085:8085
